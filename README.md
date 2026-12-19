@@ -20,7 +20,7 @@
 
 ## 🚀 โปรเจกต์ของเรา
 
-- ดูรายการโปรเจกต์ทั้งหมดได้ที่ **[all-in-one](https://saharatyokthuan.github.io/all-in-one/)**
+- ดูรายการโปรเจกต์ทั้งหมดได้ที่ **[all-in-one](https://olympus-xi.github.io/all-in-one/)**
 
 ## 🤝 ร่วมพัฒนา
 
@@ -31,4 +31,4 @@
 ## 🔗 ลิงก์
 
 - บัญชี: <https://github.com/saharatyokthuan>
-- โปรไฟล์องค์กร: [profile/README.md](https://github.com/zetxero-main/.github/blob/main/profile/README.md)
+- โปรไฟล์องค์กร: [profile/README.md](https://github.com/olympus-xi/olympus-xi)
